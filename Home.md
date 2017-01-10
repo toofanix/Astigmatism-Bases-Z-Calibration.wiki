@@ -42,3 +42,5 @@ If the trace is of good quality, then the script will plot the wx, wy and the fi
 
 Here is an example of a bad traces, which should be avoided by pressing enter.
 
+https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Bad_bead_trace.png
+
