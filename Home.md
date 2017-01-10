@@ -21,3 +21,5 @@ In the next script, I run through all the frames in the movie, and fit each bead
 ![Wx_vs_Z](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig3.png)
 ![Wy_vs_Z](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig4.png)
 
+As you can see above, the Wx and the Wy traces are not perfect. This is partly because for <300 and >700 frames, the images is too out of focus to fit well by 2D Gaussian. This means that the calibration curve we generate will be good only over this range ( frame 300-700 which is ~ 800 nm z-range)
+
