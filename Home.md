@@ -26,4 +26,13 @@ As you can see above, the Wx and the Wy traces are not perfect. This is partly b
 So, the next script ("Fit_traces.m") scrolls through each bead trace. For each trace-pair plotted below, select the left minimum, the intersection and the right minimum using the mouse cursor (it will appear as cross-hair). For traces that don’t appear appropriate for fitting, just click enter and they will be excluded from further analysis.
 The left hand figure shows the spot being analysed marked in red.
 
+SELECT LEFT MINIMUM:
+![Left_minimum](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/left_1.png)
+
+SELECT INTERSECTION:
+![INTERSECTION](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/intersection_1.png)
+
+SELECT RIGHT MINIMUM:
+![RIGHT_MINIMUM](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/right_1.png)
+
 
