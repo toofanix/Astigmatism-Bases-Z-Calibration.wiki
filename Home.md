@@ -51,3 +51,5 @@ During the execution of the script, the fitting parameters are updated on the co
 Now, the script "confirm_fits.m" can be used to remove the traces that appear to deviate significantly from the others.
 ![Remaining_traces](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig7.png)
 
+Finally run the script "Nonlinear_All_Data.m" to get a global fit for all the remaining traces together.
+
