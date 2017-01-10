@@ -6,7 +6,8 @@ Here is an example of the change in the PSF of bead as we scan through z:
 
 As you can observe from the image above, the width of the bead image changes in x and y as a function of the z position. The width of the bead image can be estimated by fitting them to a 2D Gaussian. Thus we can create Wx and Wy for every bead image in our z-stack. The image stack contain 1000 images, with 2 nm of spacing between images.
 
-Here is the full wide-field image of my camera (512 X 512 pixels):
+Here is the full wide-field image of my camera (512 X 512 pixels). This can be obtained by running the script 'DAXimage.m'. This will load the entire movie and display one of the frames in the movie.
+![DAXimage](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig1.png)
  
 
 
