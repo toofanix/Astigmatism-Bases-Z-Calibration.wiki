@@ -53,3 +53,8 @@ Now, the script "confirm_fits.m" can be used to remove the traces that appear to
 
 Finally run the script "Nonlinear_All_Data.m" to get a global fit for all the remaining traces together.
 
+![Global_fit](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig9.png)
+
+Here is the Matlab screenshot showing the parameters for the global fit.
+
+![Global_fit_parameters](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/matlab_screenshot_2.png)
