@@ -38,3 +38,7 @@ SELECT RIGHT MINIMUM:
 If the trace is of good quality, then the script will plot the wx, wy and the fit as a function of z for this particular spot.
 
 ![Wx_Wy_fit](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig6.png)
+
+
+Here is an example of a bad traces, which should be avoided by pressing enter.
+
