@@ -12,11 +12,11 @@ Here is the full wide-field image of my camera (512 X 512 pixels). This can be o
 
 In the next script('pklist.m'), I select beads that would be good candidates for z calibration. This selection is done based on the intensity of the bead, and making sure that the beads are separated from each other by at least 15 pixels, and are away from the edges of the image by 15 pixels.
 ![Bead_selection](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig2.png)
-![Wy_vs_Z](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig4.png)
+
 
 The blue circles represent beads that can be used for z calibration, and the red circles are beads that are not good candidates. 
 
 In the next script, I run through all the frames in the movie, and fit each bead identified in the image shown above to 2D Gaussian. Here are the fits of all the beads (Wx and Wy as a function of z position).
 ![Wx_vs_Z](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig3.png)
-
+![Wy_vs_Z](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig4.png)
 
