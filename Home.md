@@ -10,4 +10,8 @@ Here is the full wide-field image of my camera (512 X 512 pixels). This can be o
 ![DAXimage](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Fig1.png)
  
 
+In the next script, I select beads that would be good candidates for z calibration. This selection is done based on the intensity of the bead, and making sure that the beads are separated from each other by at least 15 pixels, and are away from the edges of the image by 15 pixels.
+
+
+
 
