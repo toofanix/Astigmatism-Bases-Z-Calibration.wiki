@@ -44,3 +44,5 @@ Here is an example of a bad traces, which should be avoided by pressing enter.
 
 ![Bad_bead_trace](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/Bad_bead_trace.png)
 
+
+During the execution of the script, the fitting parameters are updated on the command window of MATLAB. These parameters are saved in variables ‘fit_param_x’ and ‘fit_param_y’, which correspond to wx and wy respectively. As shown in the figure below, the variables are highlighted in blue as shown in the screenshot below.
