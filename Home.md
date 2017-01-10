@@ -58,3 +58,6 @@ Finally run the script "Nonlinear_All_Data.m" to get a global fit for all the re
 Here is the Matlab screenshot showing the parameters for the global fit.
 
 ![Global_fit_parameters](https://github.com/toofanix/Astigmatism-Bases-Z-Calibration/blob/master/matlab_screenshot_2.png)
+
+
+These parameters can now be using to estimate the z-position of a bead in an unknown image. This can be done by first fitting it to a 2D Gaussian to obtain Wx and Wy, and then using Wx and Wy to estimate the Z position using the parameters obtained above.
